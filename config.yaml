@@ -1,0 +1,10 @@
+data:
+  raw_path: data/raw/healthcare_synthetic_500_with_ID.csv
+  processed_path: data/processed/cleaned_data.csv
+
+model:
+  model_path: data/models/risk_model.pkl
+  test_size: 0.2
+  random_state: 42
+
+  
